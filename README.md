@@ -30,7 +30,7 @@ npm run dev
 このプロジェクトは、以下のチュートリアル動画を参考に学習・作成しました。
 
 **参考動画：**
-[Todoリストを作りながらTypescriptとReactを触ってみよう ~Typescript入門~](https://youtu.be/ANcopd8Bmao)
+[Todoリストを作りながらTypescriptとReactを触ってみよう `~Typescript入門~`](https://youtu.be/ANcopd8Bmao)
 （チャンネル名：[プログラミングチュートリアル / Shincode](https://www.youtube.com/@shincode)）
 
 ### 📝 この動画から学んだこと
